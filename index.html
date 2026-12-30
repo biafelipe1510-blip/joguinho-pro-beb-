@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Missão Secreta 💜</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fredoka@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/800.css">
+<style>body{margin:0;background:#1e0a45}
+.qz{--ink:#2d1457;--soft:#6b4f9e;--card:#fbf8ff;--lav:#e9dcff;--lil:#c39bff;--pur:#7b3fe4;
+ position:relative;min-height:100vh;min-height:100dvh;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px 16px;
+ background:linear-gradient(160deg,#1e0a45 0%,#4b1d91 45%,#8b5cf6 80%,#c9a7ff 100%);font-family:Nunito,ui-rounded,system-ui,sans-serif;color:var(--ink);box-sizing:border-box}
+.qz *{box-sizing:border-box}
+.qz::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);background-size:36px 36px;pointer-events:none}
+.qz-sky{position:absolute;inset:0;pointer-events:none}
+.qz-sky i{position:absolute;font-style:normal;color:#f3e8ff;opacity:.6;animation:qz-float 6s ease-in-out infinite}
+@keyframes qz-float{50%{transform:translateY(-16px) rotate(14deg);opacity:1}}
+.qz-card{position:relative;width:100%;max-width:440px;background:var(--card);border-radius:28px;padding:26px 22px;box-shadow:0 24px 60px #14003566,0 0 0 4px #ffffff40;text-align:center;animation:qz-in .45s cubic-bezier(.2,.9,.3,1.2) both}
+.qz-card.out{animation:qz-out .25s ease forwards}
+@keyframes qz-in{from{opacity:0;transform:translateY(30px) scale(.95)}}
+@keyframes qz-out{to{opacity:0;transform:translateX(-40px) scale(.96)}}
+.qz-tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pur);background:var(--lav);border-radius:99px;padding:6px 14px}
+.qz-emoji{font-size:58px;line-height:1.2;margin:14px 0 4px;animation:qz-float 4s ease-in-out infinite}
+.qz h1,.qz h2{font-family:Fredoka,Nunito,ui-rounded,system-ui,sans-serif;font-weight:600;line-height:1.2;margin:12px 0;text-wrap:balance;overflow-wrap:anywhere;color:var(--ink)}
+.qz h1{font-size:30px}.qz h2{font-size:22px}
+.qz p{font-size:17px;line-height:1.5;margin:10px 0;color:var(--soft);white-space:pre-line;overflow-wrap:anywhere}
+.qz button,.qz a.qz-btn{display:block;width:100%;border:0;border-radius:18px;padding:15px 16px;margin-top:12px;font:800 16px/1.3 Nunito,ui-rounded,system-ui,sans-serif;cursor:pointer;text-decoration:none;text-align:center;transition:transform .15s,box-shadow .15s,opacity .2s;overflow-wrap:anywhere}
+.qz .qz-btn{color:#fff;background:linear-gradient(90deg,#7b3fe4,#a855f7);box-shadow:0 6px 0 #4c1d95}
+.qz .qz-btn:active{transform:translateY(5px);box-shadow:0 1px 0 #4c1d95}
+.qz .qz-pulse{animation:qz-pulse 1.8s ease-in-out infinite}
+@keyframes qz-pulse{50%{scale:1.035}}
+.qz .qz-ghost,.qz .qz-opt{background:#fff;color:var(--pur);border:2px solid var(--lil)}
+.qz .qz-opt{color:var(--ink);text-align:left;animation:qz-in .35s both}
+.qz .qz-opt:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 6px 16px #7b3fe433}
+.qz .qz-opt:disabled{cursor:default;opacity:.45}
+.qz .qz-opt.sel{opacity:1;background:var(--lav);border-color:var(--pur)}
+.qz button:focus-visible,.qz a:focus-visible{outline:3px solid #f0abfc;outline-offset:2px}
+.qz-bar{height:10px;background:var(--lav);border-radius:99px;overflow:hidden;margin:14px 0 6px}
+.qz-bar b{display:block;height:100%;background:linear-gradient(90deg,#a855f7,#f0abfc);border-radius:99px;transition:width .6s ease}
+.qz-react{margin-top:16px;background:#2d1457;border-radius:18px;padding:14px;animation:qz-in .35s both}
+.qz-react small{display:block;color:#d8b4fe;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+.qz .qz-react p{color:#fff;margin:6px 0 0}
+.qz-radar{width:130px;height:130px;margin:18px auto;border-radius:50%;border:3px solid var(--lil);background:conic-gradient(#a855f700,#a855f7aa);animation:qz-spin 1.4s linear infinite}
+@keyframes qz-spin{to{transform:rotate(360deg)}}
+.qz .qz-msg{min-height:52px;font-weight:800;color:var(--ink)}
+.qz .qz-reveal{font-family:Fredoka,Nunito,system-ui,sans-serif;font-size:24px;color:var(--pur);font-weight:600;animation:qz-in .7s 1s both}
+.qz .qz-late{animation:qz-in .6s 2s both}
+.qz-conf{position:absolute;top:-30px;font-style:normal;pointer-events:none;animation:qz-fall linear forwards;z-index:5}
+@keyframes qz-fall{to{transform:translateY(110vh) rotate(420deg)}}
+@media (prefers-reduced-motion:reduce){.qz *{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}.qz-conf{display:none}}
+.qz canvas{display:block;width:100%;aspect-ratio:360/420;border-radius:20px;touch-action:none;cursor:pointer;margin-top:12px}
+.qz .qz-game{padding:16px 14px;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.qz-wrap{position:relative}
+.qz-over{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px;border-radius:20px;background:#1e0a45d9;animation:qz-in .3s both}
+.qz .qz-over h2,.qz .qz-over p{color:#fff}
+.qz .qz-vale{position:relative;text-align:left;border:3px dashed var(--pur);background:var(--lav);color:var(--ink);display:flex;gap:14px;align-items:center}
+.qz .qz-vale span{font-size:36px}
+.qz .qz-vale b{display:block;font-size:19px}
+.qz .qz-vale small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.qz .qz-vale.used{background:#fff;border-style:solid}
+</style></head><body><div id="quiz"></div>
+<script>/* Mini jogo: usado pela página pública e pela pré-visualização. */
+function mountGame(root, cfg) {
+  let alive = true, raf = 0, timers = [], cleanup = () => {};
+  const later = (fn, ms) => timers.push(setTimeout(() => alive && fn(), ms));
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+  const btn = (text, cls, fn) => { const b = el('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; };
+  const stage = el('div', 'qz'), sky = el('div', 'qz-sky');
+  for (let i = 0; i < 20; i++) {
+    const s = el('i', '', ['✦', '♥', '✧', '★', '♡', '✨'][i % 6]);
+    s.style.cssText = `left:${(i * 37 + 7) % 100}%;top:${(i * 53 + 3) % 100}%;font-size:${10 + (i % 4) * 5}px;animation-delay:-${i % 6}s`;
+    sky.append(s);
+  }
+  stage.append(sky);
+  root.replaceChildren(stage);
+  let card = null, tries = 0;
+
+  function show(build, cls) {
+    cleanup(); cleanup = () => {};
+    if (card) card.remove();
+    card = el('main', 'qz-card ' + (cls || ''));
+    build(card);
+    stage.append(card);
+    (root.closest('[data-scroll]') || document.scrollingElement).scrollTop = 0;
+  }
+
+  function confetti() {
+    for (let i = 0; i < 45; i++) {
+      const c = el('i', 'qz-conf', ['💜', '✨', '🍫', '💋', '🎉', '💖'][i % 6]);
+      c.style.cssText = `left:${Math.random() * 100}%;font-size:${14 + Math.random() * 18}px;animation-duration:${2 + Math.random() * 2}s;animation-delay:${Math.random()}s`;
+      stage.append(c);
+      later(() => c.remove(), 5200);
+    }
+  }
+
+  function welcome() {
+    const w = cfg.welcome;
+    show(c => c.append(el('span', 'qz-tag', w.badge), el('div', 'qz-emoji', '🕵️‍♀️'), el('h1', '', w.title), el('p', '', w.text), btn(w.button, 'qz-btn qz-pulse', game)));
+  }
+
+  function game() {
+    const W = 360, H = 420, FLOOR = 340, X = 62, G = 1900, JUMP = 640;
+    const goal = Math.min(100, Math.max(1, Math.round(Number(cfg.game.goal)) || 45));
+    const cv = el('canvas'), hud = el('span', 'qz-tag'), wrap = el('div', 'qz-wrap');
+    cv.setAttribute('aria-label', cfg.game.hint);
+    cv.tabIndex = 0;
+    wrap.append(cv);
+    show(c => c.append(hud, wrap, el('p', '', cfg.game.hint)), 'qz-game');
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    cv.width = W * dpr; cv.height = H * dpr;
+    const x = cv.getContext('2d');
+    x.scale(dpr, dpr);
+
+    let y = 0, vy = 0, obs, passed, dist, wait, last, t, queued, running = false;
+    const speed = () => 190 + 110 * Math.min(passed / goal, 1);
+    const label = () => (hud.textContent = cfg.game.counter.replace('{n}', passed).replace('{total}', goal));
+    function reset() { y = vy = t = dist = queued = passed = 0; obs = []; wait = 120; label(); }
+    function start() { reset(); running = true; last = 0; raf = requestAnimationFrame(loop); }
+    function jump() {
+      if (!running) return;
+      if (y === 0) vy = JUMP; else queued = 0.12; // toque um pouco antes de pousar também vale
+    }
+    const down = e => { e.preventDefault(); jump(); };
+    const key = e => { if (['Space', 'ArrowUp'].includes(e.code)) { e.preventDefault(); if (!e.repeat) jump(); } };
+    cv.addEventListener('pointerdown', down);
+    window.addEventListener('keydown', key);
+    cleanup = () => { running = false; cancelAnimationFrame(raf); window.removeEventListener('keydown', key); };
+
+    function overlay(title, text, label2, fn) {
+      const o = el('div', 'qz-over');
+      const b = btn(label2, 'qz-btn', () => { o.remove(); fn(); });
+      o.append(el('h2', '', title), el('p', '', text), b);
+      wrap.append(o);
+      return b;
+    }
+
+    function loop(now) {
+      if (!alive || !running) return;
+      const dt = last ? Math.min((now - last) / 1000, 1 / 30) : 0;
+      last = now; t += dt;
+      const v = speed();
+      vy -= G * dt; y = Math.max(0, y + vy * dt);
+      if (y === 0) vy = 0;
+      if (queued > 0) { queued -= dt; if (y === 0) { vy = JUMP; queued = 0; } }
+      dist += v * dt; wait -= v * dt;
+      if (wait <= 0 && passed + obs.filter(o => !o.done).length < goal) {
+        const type = Math.floor(Math.random() * 3);
+        obs.push({ x: W + 10, type, w: [28, 40, 34][type], h: [46, 32, 38][type] });
+        wait = v * (1.05 + Math.random() * 0.6);
+      }
+      for (const o of obs) {
+        o.x -= v * dt;
+        if (!o.done && o.x + o.w < X - 16) { o.done = true; passed++; label(); }
+        // caixa de colisão menor que o desenho, para o jogo ser gentil
+        if (o.x + 6 < X + 13 && o.x + o.w - 6 > X - 13 && y < o.h - 9) {
+          draw(); running = false; tries++;
+          const b = overlay(cfg.game.lose, cfg.game.tries.replace('{n}', tries), cfg.game.retry, start);
+          b.disabled = true; // evita reiniciar sem querer
+          later(() => (b.disabled = false), 450);
+          return;
+        }
+      }
+      obs = obs.filter(o => o.x + o.w > -10);
+      const next = obs.find(o => !o.done);
+      cv.dataset.gap = next ? Math.round(next.x - X) : 999;
+      draw();
+      if (passed >= goal) { running = false; later(win, 500); return; }
+      raf = requestAnimationFrame(loop);
+    }
+
+    function draw() {
+      const bg = x.createLinearGradient(0, 0, 0, H);
+      bg.addColorStop(0, '#1e0a45'); bg.addColorStop(1, '#7b3fe4');
+      x.fillStyle = bg; x.fillRect(0, 0, W, H);
+      x.fillStyle = '#f3e8ff';
+      for (let i = 0; i < 26; i++) {
+        const sx = (((i * 97 - dist * 0.08) % W) + W) % W, s = 1 + (i % 3);
+        x.globalAlpha = 0.35 + 0.35 * Math.abs(Math.sin(t * 2 + i));
+        x.fillRect(sx, (i * 61) % 270 + 10, s, s);
+      }
+      x.globalAlpha = 1;
+      circle(290, 70, 30, '#e9dcff'); circle(280, 63, 7, '#c9a7ff'); circle(300, 82, 4, '#c9a7ff');
+      x.fillStyle = '#c39bff'; x.fillRect(0, FLOOR, W, H - FLOOR);
+      x.fillStyle = '#e9dcff'; x.fillRect(0, FLOOR, W, 5);
+      x.fillStyle = '#8b5cf6';
+      for (let i = 0; i < 12; i++) x.fillRect((((i * 37 - dist) % 400) + 400) % 400 - 20, FLOOR + 18 + (i % 3) * 18, 14, 4);
+      for (const o of obs) obstacle(o);
+      hero(X, FLOOR - y);
+    }
+    function circle(cx, cy, r, color) { x.fillStyle = color; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); }
+    function shape(points, color) {
+      x.fillStyle = color; x.beginPath();
+      points.forEach((p, i) => (i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])));
+      x.closePath(); x.fill();
+    }
+    function obstacle(o) {
+      const l = o.x, w = o.w, top = FLOOR - o.h;
+      if (o.type === 0) { // cristal
+        shape([[l + w / 2, top], [l + w, top + 16], [l + w * 0.8, FLOOR], [l + w * 0.2, FLOOR], [l, top + 16]], '#f0abfc');
+        shape([[l + w / 2, top], [l + w / 2, FLOOR], [l + w * 0.2, FLOOR], [l, top + 16]], '#fbcfe8');
+      } else if (o.type === 1) { // pedra
+        x.fillStyle = '#2d1457'; x.beginPath(); x.ellipse(l + w / 2, FLOOR, w / 2, o.h, 0, Math.PI, 0); x.fill();
+        circle(l + 13, FLOOR - 16, 4, '#6b4f9e'); circle(l + 27, FLOOR - 9, 3, '#6b4f9e');
+      } else { // pilha de arquivos secretos
+        for (let i = 0; i < 3; i++) { x.fillStyle = i % 2 ? '#e9dcff' : '#fbf8ff'; x.fillRect(l + (i % 2) * 3, FLOOR - 12 * (i + 1), w - 3, 11); }
+        circle(l + w / 2, top + 7, 5, '#e11d74');
+      }
+    }
+    function hero(cx, foot) {
+      const step = y === 0 && running ? Math.sin(dist / 14) * 5 : 0;
+      x.fillStyle = '#2d1457'; x.fillRect(cx - 12 + step, foot - 8, 9, 8); x.fillRect(cx + 3 - step, foot - 8, 9, 8);
+      circle(cx, foot - 27, 22, '#d8b4fe');
+      circle(cx + 4, foot - 31, 4, '#2d1457'); circle(cx + 16, foot - 31, 4, '#2d1457');
+      circle(cx + 5, foot - 32, 1.3, '#fff'); circle(cx + 17, foot - 32, 1.3, '#fff');
+      circle(cx - 3, foot - 21, 3.5, '#f0abfc');
+      x.strokeStyle = '#2d1457'; x.lineWidth = 2; x.beginPath(); x.arc(cx + 10, foot - 23, 4, 0.2, 2.9); x.stroke();
+      x.fillStyle = '#4c1d95'; x.fillRect(cx - 22, foot - 46, 44, 6); x.fillRect(cx - 13, foot - 62, 26, 17);
+      x.fillStyle = '#f0abfc'; x.fillRect(cx - 13, foot - 50, 26, 4);
+    }
+
+    reset(); draw();
+    overlay(cfg.game.readyTitle, cfg.game.readyText.replace('{total}', goal), cfg.game.go, () => { cv.focus({ preventScroll: true }); start(); });
+  }
+
+  function win() {
+    const r = cfg.result;
+    show(c => c.append(el('div', 'qz-emoji', '🏆'), el('h1', '', r.title), el('p', '', r.text), el('p', 'qz-reveal', r.reveal), btn(r.button, 'qz-btn qz-late', vouchers)));
+    confetti();
+  }
+
+  function vouchers() {
+    const p = cfg.prizes, phone = String(p.whatsapp || '').replace(/\D/g, '');
+    show(c => {
+      c.append(el('h1', '', p.title), el('p', '', p.text));
+      for (const v of p.list) {
+        const b = btn('', 'qz-vale', () => {
+          b.classList.add('used');
+          sub.textContent = p.used;
+          if (phone && !b.nextElementSibling?.matches('a')) {
+            const a = el('a', 'qz-btn', p.send);
+            a.href = `https://wa.me/${phone}?text=${encodeURIComponent(p.message.replace('{vale}', v.name))}`;
+            a.target = '_blank'; a.rel = 'noopener';
+            b.after(a);
+          }
+          confetti();
+        });
+        const info = el('div'), sub = el('small', '', v.text);
+        info.append(el('b', '', v.name), sub);
+        b.append(el('span', '', v.icon), info);
+        c.append(b);
+      }
+      c.append(btn(p.again, 'qz-ghost', welcome));
+    });
+    confetti();
+  }
+
+  welcome();
+  return () => { alive = false; cleanup(); timers.forEach(clearTimeout); root.replaceChildren(); };
+}
+
+mountGame(document.getElementById('quiz'), {"pageTitle":"Missão Secreta 💜","welcome":{"badge":"🔒 Missão secreta","title":"Olá, agente!","text":"Tem uma recompensa secreta te esperando.\nSó precisa pular uns obstáculos. Fácil… ou não.","button":"ACEITAR MISSÃO"},"game":{"goal":"45","counter":"Obstáculos {n}/{total}","hint":"Toque na tela do jogo para pular","readyTitle":"Preparada?","readyText":"Pule {total} obstáculos para liberar a recompensa.","go":"JOGAR","lose":"tenta dnv boca abrida","tries":"Tentativas perdidas: {n}","retry":"TENTAR DE NOVO"},"result":{"title":"MISSÃO CONCLUÍDA!","text":"Depois de uma investigação muito séria, o responsável por tudo isso é…","reveal":"EU KKKKKKK","button":"VER MINHA RECOMPENSA 🎁"},"prizes":{"title":"Seus vales 💜","text":"Toque em um vale para resgatar.","used":"Resgatado! Mostre esta tela pra cobrar 😌","again":"Jogar de novo","list":[{"icon":"🍫","name":"Vale chocolate","text":"Um chocolate à sua escolha."},{"icon":"🌙","name":"Vale date","text":"Um encontro. Você escolhe o dia."},{"icon":"💋","name":"Vale bjinhos","text":"Sem limite de validade."}],"whatsapp":"","send":"AVISAR QUE QUERO 📲","message":"Quero resgatar meu {vale} 💜"}});
+</script></body></html>
